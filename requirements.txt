@@ -1,0 +1,6 @@
+# NIANSYS Inbox Assistant — runtime dependencies
+#
+# Pin the major versions but allow minor updates. Re-pin when a release
+# matters for reproducibility (e.g. tagging an article-of-record version).
+niansys>=0.1.1,<0.2
+anthropic>=0.40.0,<1.0
